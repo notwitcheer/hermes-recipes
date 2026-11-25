@@ -42,6 +42,7 @@ nav:
       - lock it down: recipes/secure-hermes/README.md
       - your own agent on one GPU: recipes/sovereign-gpu/README.md
   - Hermes Wingtips: wingtips/index.md
+  - troubleshooting: troubleshooting/index.md
   - release explainers: explainers/index.md
   - Hermes Autopilot prompts: prompts/index.md
   - threads & cards: threads.md
