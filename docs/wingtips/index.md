@@ -123,3 +123,16 @@ the running X search (latest-first, needs X): [from:witcheer "Hermes Wingtips"](
 - [#3: your agent didn't forget, its memory is a frozen snapshot](03-your-agent-didn-t-forget-its-memory-is-a-frozen.md) · 2026-06-22 · [on X](https://x.com/witcheer/status/2069020659829608570)
 - [#2: the 🗜️ icon, what context compression keeps and what it drops](02-the-icon-what-context-compression-ke.md) · 2026-06-19 · [on X](https://x.com/witcheer/status/2068027535955468533)
 - [#1: running a hermes agent in a telegram group and it just sits there silent?](01-running-a-hermes-agent-in-a-telegram-gro.md) · 2026-06-18 · [on X](https://x.com/witcheer/status/2067717599090143569)
+
+---
+
+<div style="margin:1.5rem 0;padding:1rem 1.2rem;border:1px solid rgba(255,179,0,0.35);border-radius:8px;background:rgba(255,179,0,0.06);">
+  <p style="margin:0 0 0.5rem 0;"><strong>the witcheer almanac</strong>: one weekly curated dispatch on Hermes Agent tips, community builds, and local model benchmarks. plus the full starter pack on confirm.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/witcheer" method="post" target="_blank" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;margin:0;">
+    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" style="flex:1;min-width:220px;padding:0.5rem 0.75rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);background:rgba(0,0,0,0.35);color:inherit;font-size:0.9rem;" />
+    <input type="hidden" name="tag" value="recipes" />
+    <input type="hidden" name="embed" value="1" />
+    <button type="submit" style="padding:0.5rem 1rem;border-radius:6px;border:none;background:#ffb300;color:#111;font-weight:600;font-size:0.9rem;cursor:pointer;">Subscribe</button>
+  </form>
+  <p style="margin:0.45rem 0 0 0;font-size:0.8rem;opacity:0.75;">no spam, no sponsors. check your inbox to confirm. <a href="https://buttondown.com/witcheer/archive/">read past issues</a>.</p>
+</div>

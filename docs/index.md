@@ -6,7 +6,18 @@ Hermes Agent is Nous Research's open-source agent: autonomous skill creation, pe
 
 ## the almanac
 
-these recipes usually start as posts in the witcheer almanac, my weekly notes from running local AI on my own hardware. read the back issues or subscribe at [buttondown.com/witcheer](https://buttondown.com/witcheer).
+these recipes usually start as posts in the witcheer almanac, my weekly notes from running local AI on my own hardware.
+
+<div style="margin:1.5rem 0;padding:1rem 1.2rem;border:1px solid rgba(255,179,0,0.35);border-radius:8px;background:rgba(255,179,0,0.06);">
+  <p style="margin:0 0 0.5rem 0;"><strong>the witcheer almanac</strong>: one weekly curated dispatch on Hermes Agent tips, community builds, and local model benchmarks. plus the full starter pack on confirm.</p>
+  <form action="https://buttondown.com/api/emails/embed-subscribe/witcheer" method="post" target="_blank" style="display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;margin:0;">
+    <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" style="flex:1;min-width:220px;padding:0.5rem 0.75rem;border-radius:6px;border:1px solid rgba(255,255,255,0.2);background:rgba(0,0,0,0.35);color:inherit;font-size:0.9rem;" />
+    <input type="hidden" name="tag" value="recipes" />
+    <input type="hidden" name="embed" value="1" />
+    <button type="submit" style="padding:0.5rem 1rem;border-radius:6px;border:none;background:#ffb300;color:#111;font-weight:600;font-size:0.9rem;cursor:pointer;">Subscribe</button>
+  </form>
+  <p style="margin:0.45rem 0 0 0;font-size:0.8rem;opacity:0.75;">no spam, no sponsors. check your inbox to confirm. <a href="https://buttondown.com/witcheer/archive/">read past issues</a>.</p>
+</div>
 
 ## the bar
 
@@ -17,7 +28,6 @@ every command in a recipe ran on real hardware before publishing. no copy-paste 
 - [24/7 Hermes Agent on a Mac Mini M4](recipes/mac-mini-24-7/README.md): the launchd gotcha and watchdog, the `[SILENT]` cron pattern, a git-synced workspace, the human-in-the-loop approval rule
 - [Hermes Agent on a cheap VPS](recipes/cheap-vps/README.md): the secure-box hardening script, the install one-liner, driving it over tmux, the systemd setup that survives a reboot
 - [lock down a self-hosted Hermes Agent](recipes/secure-hermes/README.md): what the gateway, dashboard, and API server expose, secret hygiene, backup/restore, least-privilege scoping, an exposure-audit script
-- [your own agent on one GPU](recipes/sovereign-gpu/README.md): llama-server and the gateway as boot-persistent systemd units, the identity templates, the starter skill pack, the drain/restore pattern, zero inbound ports
 - [your own agent on one GPU](recipes/sovereign-gpu/README.md): llama-server and the gateway as boot-persistent systemd units, the SOUL/USER/MEMORY identity templates, a starter skill pack, the drain/restore pattern for borrowing the GPU back, zero inbound ports
 
 ## Hermes Wingtips
