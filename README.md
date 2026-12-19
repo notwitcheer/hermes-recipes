@@ -30,4 +30,8 @@ coming next:
 
 the daily tip series, collected on the site: [Hermes Wingtips](https://notwitcheer.github.io/hermes-recipes/wingtips/). for agents: [llms.txt](https://notwitcheer.github.io/hermes-recipes/llms.txt).
 
+## Nous Portal profile presets
+
+five standalone, probe-backed Hermes Agent profile distributions tuned for Nous Portal (affordability, coding, personal assistant, isolated email triage, and research wiki): [Nous Portal presets catalog](https://notwitcheer.github.io/hermes-recipes/presets/).
+
 watch the repo for new recipes. found a problem with one? open an issue, I fix what I ship.

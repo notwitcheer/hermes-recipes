@@ -30,6 +30,10 @@ every command in a recipe ran on real hardware before publishing. no copy-paste 
 - [lock down a self-hosted Hermes Agent](recipes/secure-hermes/README.md): what the gateway, dashboard, and API server expose, secret hygiene, backup/restore, least-privilege scoping, an exposure-audit script
 - [your own agent on one GPU](recipes/sovereign-gpu/README.md): llama-server and the gateway as boot-persistent systemd units, the SOUL/USER/MEMORY identity templates, a starter skill pack, the drain/restore pattern for borrowing the GPU back, zero inbound ports
 
+## Nous Portal profile presets
+
+one-command Hermes Agent profile distributions tuned for Nous Portal from our own API probes (affordability, coding, personal assistant, isolated email triage, and research wiki): [Nous Portal profile presets](presets/index.md) (5 presets across 6 repos).
+
 ## Hermes Wingtips
 
 the daily tip series, collected: [Hermes Wingtips](wingtips/index.md) (70 tips, newest first). point an agent at [llms.txt](llms.txt).
